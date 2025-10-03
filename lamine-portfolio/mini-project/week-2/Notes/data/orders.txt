@@ -1,0 +1,14 @@
+===ORDER===
+Order ID: 1
+Customer name: Mohamed Lamine
+Customer address: Holloway Road, LONDON
+Customer phone: 07912345678
+Status: Out for delivery
+
+===ORDER===
+Order ID: 2
+Customer name: John Jones
+Customer address: Main Street, LONDON
+Customer phone: 07987654321
+Status: preparing
+
