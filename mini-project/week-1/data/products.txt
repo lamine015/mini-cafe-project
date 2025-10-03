@@ -1,0 +1,22 @@
+Hot Drinks:
+ - Espresso
+ - Mocha
+ - Flat white
+ - Capuccino
+ - Latte
+ - Chai
+
+Cold Drinks:
+ - Milkshake
+ - Smoothie
+ - Orange Juice
+ - Coffee Frappe
+
+Pasteries & Cakes:
+ - Cookies
+ - Croissant
+ - Lotus Milk Cake
+ - Choc Fudge Cake
+ - tiramesu
+ - Dubai Choc Cake
+
